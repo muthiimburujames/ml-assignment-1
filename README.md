@@ -92,4 +92,4 @@ See `requirements.txt` for the full list. The main ones are:
 
 ---
 
-*MUT — Machine Learning, Semester 1 2026*
+*MUT — Machine Learning, Semester 2 2026*
